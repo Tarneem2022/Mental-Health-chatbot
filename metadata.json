@@ -1,0 +1,7 @@
+{
+  "name": "Anees - AI Anonymous Mental Health Support",
+  "description": "A secure, anonymous chatbot system providing empathetic mental health support and crisis referral services, grounded in professional guidelines.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
